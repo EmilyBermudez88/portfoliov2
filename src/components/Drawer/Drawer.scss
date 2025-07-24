@@ -57,4 +57,40 @@
       margin-left: 0;
     }
   }
+
+  &--closed {
+    display: none;
+  }
+}
+
+.drawer--opening {
+  animation: open-animation 0.4s forwards;
+}
+.drawer--closing {
+  animation: close-animation 0.4s forwards;
+}
+
+
+@keyframes open-animation {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes close-animation {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
 }

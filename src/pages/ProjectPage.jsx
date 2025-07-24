@@ -25,6 +25,7 @@ const ProjectPage = () => {
 
   const [openDrawer, setOpenDrawer] = useState(false);
   const [selectedProject, setSelectedProject] = useState({});
+  const selectionMade = Object.keys(selectedProject).length > 0;
 
   const openDrawerWithProject = (projectName) => {
     const project = projectDataSet.find((project) => project.title === projectName);
@@ -48,7 +49,7 @@ const ProjectPage = () => {
           </div>
         </Page.Content>
       </Page>
-      { openDrawer && (
+      { selectionMade && (
         <Drawer open={openDrawer} closeDrawer={() => setOpenDrawer(false)} project={selectedProject} image={imageMap[selectedProject.image].used}/>
       )}
     </>

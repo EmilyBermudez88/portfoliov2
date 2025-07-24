@@ -1,3 +1,14 @@
 .button {
-  display: inline-block;
+  box-sizing: border-box;
+  padding: var(--spacing-2x) var(--spacing-3x);
+  font-size: 16px;
+  background-color: blue;
+  border: none;
+
+  &--icon {
+    width: fit-content;
+    height: fit-content;
+    padding: var(--spacing-2x);
+    border: none;
+  }
 }

@@ -14,7 +14,9 @@ const ProjectItem = ({ image, projectName, openDrawerWithProject, widthModifier 
       <img className={`project__image ${widthClassNames}`} src={image} alt={`technology displaying home screen of ${projectName}`}/>
       <div className="overlay" tabIndex={0}>
         <Text as='h2' className="project__title" size={24} weight={500}>{projectName}</Text>
-        <Button className="project__button" onClick={() => openDrawerWithProject(projectName)}>Find out More</Button>
+        <Button className="project__button" onClick={() => openDrawerWithProject(projectName)}>
+          <Text as="span" family="questrial">FIND OUT MORE</Text>
+        </Button>
       </div>
     </section>
   )
