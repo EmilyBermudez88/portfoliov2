@@ -1,0 +1,8 @@
+.project-page {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-6x);
+    margin: 0 auto;
+  }
+}

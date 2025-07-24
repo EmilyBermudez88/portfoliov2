@@ -14,7 +14,7 @@ const PageHeader = ({ children }) => {
 const PageContent = ({ title, children }) => {
   return (
     <main className="page__content">
-      <Text as='h1' size={64} family='questrial'>{title}</Text>
+      <Text as='h1' size={64} family='questrial' className="page__title">{title}</Text>
       {children}
     </main>
   )

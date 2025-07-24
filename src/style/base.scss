@@ -7,15 +7,16 @@
   --spacing-3x: 12px;
   --spacing-4x: 16px;
   --spacing-6x: 24px;
+  --spacing-8x: 32px;
 
   --border: 1px solid white;
+  --border-radius: 8px;
 
   --font-family-questrial: 'Questrial', sans-serif;
   --font-family-sans-serif: 'Lexend', 'sans-serif';
   --font-family-serif: 'Times New Roman', 'serif';
   --font-family-monospace: 'monospace';
-
-  h1, h2, h3, h4 {
-    margin: 0;
-  }
+}
+h1, h2, h3, h4 {
+  margin: 0;
 }

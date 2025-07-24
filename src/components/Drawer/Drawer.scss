@@ -1,0 +1,60 @@
+.drawer {
+  // Undo styles that chrome applies to <dialog> elements
+  border: initial;
+  height: initial;
+  left: initial;
+  margin: initial;
+  padding: var(--spacing-6x);
+  box-sizing: border-box;
+
+  width: 500px;
+  max-height: 100%;
+  position: fixed;
+  
+  &__header {
+    display: grid;
+    grid-template: "title close-button"
+                   "subtitle subtitle";
+    grid-template-columns: 1fr 40px;
+    margin-bottom: var(--spacing-6x);
+  }
+
+  &__title {
+    grid-area: title;
+
+    &--h3 {
+      margin: var(--spacing-4x) 0;
+    }
+  }
+
+  &__subtitle {
+    grid-area: subtitle;
+    opacity: 0.6;
+  }
+
+  &__button {
+    grid-area: close-button;
+  }
+
+  &__image {
+    object-fit: contain;
+    width: 100%;
+  }
+
+  &__language-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  &__language {
+    display: inline-block;
+    padding: var(--spacing-base) var(--spacing-2x);
+    margin: 0 var(--spacing-2x);
+    border-radius: var(--border-radius);
+    background-color:rgb(237, 204, 40);
+
+    &:first-child {
+      margin-left: 0;
+    }
+  }
+}
