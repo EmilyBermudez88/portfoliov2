@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+:root {
+  --spacing-base: 4px;
+  --spacing-2x: 8px;
+  --spacing-3x: 12px;
+  --spacing-4x: 16px;
+  --spacing-6x: 24px;
+
+  --border: 1px solid white;
+
+  --font-family-questrial: 'Questrial', sans-serif;
+  --font-family-sans-serif: 'Lexend', 'sans-serif';
+  --font-family-serif: 'Times New Roman', 'serif';
+  --font-family-monospace: 'monospace';
+
+  h1, h2, h3, h4 {
+    margin: 0;
+  }
+}

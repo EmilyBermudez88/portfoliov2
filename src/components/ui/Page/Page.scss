@@ -1,0 +1,18 @@
+#root {
+  height: 100vh;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.page {
+  &__header {
+    padding: var(--spacing-3x);
+    background-color: #515151;;
+  }
+
+  &__content {
+    margin: 0 auto;
+    padding: var(--spacing-6x);
+    max-width: 1440px;
+  }
+}

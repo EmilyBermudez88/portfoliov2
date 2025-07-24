@@ -1,0 +1,15 @@
+.nav-bar {
+  justify-self: end;
+}
+
+.nav-link {
+  padding: 0 var(--spacing-3x);
+
+  &:not(:last-child) {
+    border-right: var(--border);
+  }
+
+  &.active {
+    color: white;
+  }
+}
