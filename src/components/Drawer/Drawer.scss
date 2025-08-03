@@ -1,22 +1,27 @@
 .drawer {
-  // Undo styles that chrome applies to <dialog> elements
   border: initial;
   height: initial;
   left: initial;
   margin: initial;
-  padding: var(--spacing-6x);
+  padding: 0;
   box-sizing: border-box;
 
   width: 500px;
   max-height: 100%;
   position: fixed;
+  display: grid;
+  grid-template-rows: max-content 1fr;
   
   &__header {
     display: grid;
     grid-template: "title close-button"
                    "subtitle subtitle";
     grid-template-columns: 1fr 40px;
-    margin-bottom: var(--spacing-6x);
+    padding: var(--spacing-6x);
+  }
+
+  &__content {
+    padding: 0 var(--spacing-6x) var(--spacing-6x)
   }
 
   &__title {
@@ -58,18 +63,26 @@
     }
   }
 
+  &__footer {
+    border-top: var(--border);
+    padding: var(--spacing-4x) 0;
+    display: flex;
+    justify-content: flex-start;
+    gap: var(--spacing-4x);
+  }
+
   &--closed {
     display: none;
   }
-}
 
-.drawer--opening {
-  animation: open-animation 0.4s forwards;
-}
-.drawer--closing {
-  animation: close-animation 0.4s forwards;
-}
+  &--closing {
+    animation: close-animation 0.2s forwards;
+  }
 
+  &--opening {
+    animation: open-animation 0.4s forwards;
+  }
+}
 
 @keyframes open-animation {
   0% {

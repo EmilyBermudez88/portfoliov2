@@ -3,21 +3,21 @@ import { faXmark } from '@fortawesome/free-solid-svg-icons';
 
 import Button from '../ui/Button/Button';
 import Text from '../ui/Text/Text';
+import Link from '../ui/Link/Link';
 import './Drawer.scss';
 
 const Drawer = ({ open, closeDrawer, project, image }) => {
   const { title, subtitle, description, languages, site, gitHub } = project;
   const dialogEl = useRef(null);
   const firstFocusableEl = useRef(null);
+  const lastFocusableEl = useRef(null);
+  const prevFocusedEl = useRef(null);
 
   const [ openState, setOpenState ] = useState('closed');
 
   const handleAnimationEnd = () => {
-    console.log('is this calling?');
     if (openState === 'closing') {
       setOpenState('closed');
-      
-      // closeDrawer(); // Only call after animation ends
     }
     else if (openState === 'opening') {
       setOpenState('open');
@@ -27,44 +27,55 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
 
   const handleKeyDown = (e) => {
     if (e.key === 'Escape' && openState === 'open') {
-      // setOpenState('closing');
+      e.preventDefault();
       closeDrawer();
+    } else if (e.key === 'Tab') {
+      if (!e.shiftKey && document.activeElement === lastFocusableEl.current) {
+        e.preventDefault();
+        firstFocusableEl.current.focus();
+      } else if (e.shiftKey && document.activeElement === firstFocusableEl.current) {
+        e.preventDefault();
+        lastFocusableEl.current.focus();
+      }
     }
   }
-
 
   useEffect(() => {
     if (open) {
       if (openState === 'closed') {
-         dialogEl.current.showModal();
+        prevFocusedEl.current = document.activeElement;
+        dialogEl.current.showModal();
         setOpenState('opening');
       }
-      // if (openState === 'closing') {
-      //   console.log('CLOSED')
-      //   setTimeout(() => {
-      //     closeDrawer();
-      //     dialogEl.current.close();
-      //   },600)
-        
-      // }
+
+      const checkClickTarget = (e) => {
+        const openedDrawer = document.querySelector('.drawer--open');
+        if (e.target === openedDrawer) {
+          closeDrawer();
+        }
+      } 
+
+      setTimeout(() => {
+        document.addEventListener('click', checkClickTarget);
+      }, 400);
+      
+      return (
+        document.removeEventListener('click', checkClickTarget)
+      );
     } 
     else {
-      //THIS LOGIC IS BROKEN
-      console.log('i guess its closed', open)
       if (openState === 'open') {
         setOpenState('closing');
       } else if (openState === 'closed') {
-        console.log('IS THIS FUCKING CLOSING')
         closeDrawer();
         dialogEl.current.close();
+        Promise.resolve().then(() => {
+          prevFocusedEl.current.focus();
+        })
       }
     }
-  }, [open, openState])
+  }, [open, openState, closeDrawer])
 
-
-  useEffect(() => {
-    console.log(openState)
-  }, [openState])
   return(
     <dialog ref={dialogEl}
             role="dialog"
@@ -88,10 +99,12 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
             </li>
           )}
         </ul>
-        <Text as='h3' className="drawer__title--h3" size={18} weight={500}>Website</Text>
-        <Text>{site}</Text>
-        <Text as='h3' className="drawer__title--h3" size={18} weight={500}>GitHub</Text>
-        <Text>{gitHub}</Text>
+        <footer className="drawer__footer">
+          {/* <Text as='h3' className="drawer__title--h3" size={18} weight={500}>Website</Text> */}
+          <Link href={site} external={true} type="button">WEBSITE</Link>
+          {/* <Text as='h3' className="drawer__title--h3" size={18} weight={500}>GitHub</Text> */}
+          <Link ref={lastFocusableEl} href={gitHub} external={true} type="button" >GITHUB</Link>
+        </footer>
       </div>
     </dialog>
   )

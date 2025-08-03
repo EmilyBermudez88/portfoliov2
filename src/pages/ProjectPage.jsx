@@ -27,34 +27,41 @@ const ProjectPage = () => {
   const [selectedProject, setSelectedProject] = useState({});
   const selectionMade = Object.keys(selectedProject).length > 0;
 
+
+  // Open drawer and track which project/button
   const openDrawerWithProject = (projectName) => {
-    const project = projectDataSet.find((project) => project.title === projectName);
-    setSelectedProject(project);
-    setOpenDrawer(true)
-  }
+    setSelectedProject(projectDataSet.find((project) => project.title === projectName));
+    setOpenDrawer(true);
+  };
 
   return (
     <>
       <Page>
         <Page.Header />
-        <Page.Content title={'Projects'}>
+        <Page.Content title={'projects'}>
           <div className="project-page__list">
-            {projectDataSet.map((project, idx) =>
-              <ProjectItem key={idx}
-                           projectName={project.title}
-                           widthModifier={project.width}
-                           image={imageMap[project.image].home}
-                           openDrawerWithProject={openDrawerWithProject}/>
-            )}
+            {projectDataSet.map((project, idx) => (
+              <ProjectItem
+                key={idx}
+                projectName={project.title}
+                widthModifier={project.width}
+                image={imageMap[project.image].home}
+                openDrawerWithProject={openDrawerWithProject}
+              />
+            ))}
           </div>
         </Page.Content>
       </Page>
-      { selectionMade && (
-        <Drawer open={openDrawer} closeDrawer={() => setOpenDrawer(false)} project={selectedProject} image={imageMap[selectedProject.image].used}/>
+      {selectionMade && (
+        <Drawer
+          open={openDrawer}
+          closeDrawer={() => setOpenDrawer(false)}
+          project={selectedProject}
+          image={imageMap[selectedProject.image]?.used}
+        />
       )}
     </>
-
-  )
-}
+  );
+};
 
 export default ProjectPage;

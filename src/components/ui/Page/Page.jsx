@@ -1,3 +1,4 @@
+import classnames from "classnames";
 import NavigationBar from "../../NavigationBar/NavigationBar";
 import Text from "../Text/Text";
 import "./Page.scss";
@@ -11,11 +12,15 @@ const PageHeader = ({ children }) => {
   )
 }
 
-const PageContent = ({ title, children }) => {
+const PageContent = ({ children, colour, className, title }) => {
   return (
-    <main className="page__content">
-      <Text as='h1' size={64} family='questrial' className="page__title">{title}</Text>
-      {children}
+    <main className="page__main" style={{ backgroundColor: colour }}>
+      { title &&
+         <Text as='h1' size={64} family='questrial' className="page__title">{title}</Text>
+      }
+      <div className={classnames("page__content", className)}>
+        {children}
+      </div> 
     </main>
   )
 }

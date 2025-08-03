@@ -1,6 +1,7 @@
 .project-page {
   &__list {
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: var(--spacing-6x);
     margin: 0 auto;

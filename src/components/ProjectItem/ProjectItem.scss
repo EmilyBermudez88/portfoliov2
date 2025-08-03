@@ -40,19 +40,26 @@
 
   .project__title,
   .project__button {
-    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+
   }
   &:hover,
-  &:focus,
   &:focus-within {
+    outline: none;
     background: linear-gradient(#0000004d, #000000e6);
     .project__title,
     .project__button {
-      visibility: visible;
+      // visibility: visible;
+      opacity: 1;
+      pointer-events: auto;
     }
   }
-  
+  &:focus {
+    border: 1px solid white;
+  }
 }
+// &:has(.project__button.visible)
 
 .divider--vertical {
   padding: 0 var(--spacing-2x);

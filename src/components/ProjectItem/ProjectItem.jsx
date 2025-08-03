@@ -7,19 +7,22 @@ const ProjectItem = ({ image, projectName, openDrawerWithProject, widthModifier 
   const widthClassNames = classnames({
     narrow: widthModifier === 'narrow',
     wide: widthModifier === 'wide'
-  })
+  });
 
-  return(
-    <section className={`project ${widthClassNames}`} >
+  return (
+    <section className={`project ${widthClassNames}`}>
       <img className={`project__image ${widthClassNames}`} src={image} alt={`technology displaying home screen of ${projectName}`}/>
-      <div className="overlay" tabIndex={0}>
+      <div className="overlay">
         <Text as='h2' className="project__title" size={24} weight={500}>{projectName}</Text>
-        <Button className="project__button" onClick={() => openDrawerWithProject(projectName)}>
+        <Button
+          className="project__button"
+          onClick={() => openDrawerWithProject(projectName)}
+        >
           <Text as="span" family="questrial">FIND OUT MORE</Text>
         </Button>
       </div>
     </section>
-  )
+  );
 }
 
 export default ProjectItem;

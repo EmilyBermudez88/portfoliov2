@@ -2,6 +2,8 @@
   height: 100vh;
   width: 100%;
   margin: 0 auto;
+  display: grid;
+  grid-template-rows: auto 1fr;
 }
 
 .page {
@@ -10,10 +12,22 @@
     background-color: #515151;;
   }
 
+  &__main {
+    padding: var(--spacing-6x);
+  }
+
   &__content {
     margin: 0 auto;
-    padding: var(--spacing-6x);
     max-width: 1440px;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 50% 1fr;
+    gap: var(--spacing-6x);
+
+    &:has(> :only-child) {
+      grid-template-columns: 1fr;
+    }
+    
   }
 
   &__title {
