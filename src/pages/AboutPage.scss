@@ -1,0 +1,57 @@
+.about {
+  &__intro,
+  &__info {
+    align-self: center;
+  }
+
+  &__info {
+    overflow: auto;
+    max-height: calc(100vh - 96px);
+    padding-right: var(--spacing-6x);
+    margin-right: calc(0px - var(--spacing-6x));
+  }
+
+  &__bio {
+    border-bottom: var(--border);
+    .text {
+      margin-bottom: var(--spacing-6x);
+    }
+  }
+
+  &__technologies {
+    margin-top: var(--spacing-6x);
+    &__list {
+      margin: var(--spacing-2x) 0;
+      list-style-type: none;
+      padding-left: 0;
+      li {
+        display: inline-block;
+        padding-right: var(--spacing-2x);
+      }
+    }
+  }
+}
+
+@media (max-width: 950px) {
+  .about {
+    &__name {
+      font-size: 60px !important;
+    }
+
+    &__role {
+      font-size: 30px !important;
+    }
+  }
+}
+
+@media (max-width: 750px) {
+  .about {
+    &__intro {
+      padding: var(--spacing-10x) 0;
+    }
+
+    &__name {
+      font-size: 72px !important;
+    }
+  }
+}

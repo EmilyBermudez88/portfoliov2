@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap');
 
 :root {
   --spacing-base: 4px;
@@ -8,6 +9,7 @@
   --spacing-4x: 16px;
   --spacing-6x: 24px;
   --spacing-8x: 32px;
+  --spacing-10x: 40px;
 
   --border: 1px solid white;
   --border-radius: 8px;
@@ -15,8 +17,8 @@
   --font-family-questrial: 'Questrial', sans-serif;
   --font-family-sans-serif: 'Lexend', 'sans-serif';
   --font-family-serif: 'Times New Roman', 'serif';
-  --font-family-monospace: 'monospace';
+  --font-family-monospace: 'Cutive Mono', 'monospace';
 }
-h1, h2, h3, h4 {
+h1, h2, h3, h4, p {
   margin: 0;
 }

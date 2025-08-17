@@ -34,3 +34,19 @@
     margin-bottom: var(--spacing-6x);
   }
 }
+
+@media (max-width: 900px) {
+  .page {
+    &__content {
+      grid-template-columns: 45% 1fr;
+    }
+  }
+}
+
+@media (max-width: 750px) {
+  .page {
+    &__content {
+      display: block;
+    }
+  }
+}

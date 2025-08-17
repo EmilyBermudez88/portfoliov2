@@ -15,7 +15,7 @@
   &__image {
     margin: 0 auto;
     object-fit: contain;
-    max-width: 60%;
+    max-width: 70%;
     &.wide {
       max-width: 85%;
     }
@@ -59,8 +59,32 @@
     border: 1px solid white;
   }
 }
-// &:has(.project__button.visible)
 
 .divider--vertical {
   padding: 0 var(--spacing-2x);
+}
+
+@media (max-width: 750px) {
+  .project {
+    &.narrow,
+    &.wide {
+      width: 100%;
+      height: 350px;
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  .project {
+    &.narrow,
+    &.wide {
+      height: 300px;
+    }
+
+    &__image {
+      &.wide {
+        max-width: 90%;
+      }
+    }
+  }
 }
