@@ -4,6 +4,7 @@
 
 .nav-link {
   padding: 0 var(--spacing-3x);
+  color: var(--font-dark-colour);
 
   &:not(:last-child) {
     border-right: var(--border);

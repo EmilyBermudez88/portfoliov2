@@ -14,11 +14,24 @@
   --border: 1px solid white;
   --border-radius: 8px;
 
+  --background-colour: rgb(246, 245, 245);
+  --page-header-colour: rgb(80, 80, 80);
+  --font-colour: rgb(90, 90, 90);
+  --font-dark-colour: rgb(40, 40, 40);
+  --font-light-colour: rgb(240, 240, 240);
+  // --divider-colour: rgb(20, 20, 20);
+  --purple: rgb(171, 114, 212);
+  --purple-light: rgb(210, 147, 255);
+  --purple-dark: rgb(154, 101, 191);
+
   --font-family-questrial: 'Questrial', sans-serif;
   --font-family-sans-serif: 'Lexend', 'sans-serif';
   --font-family-serif: 'Times New Roman', 'serif';
   --font-family-monospace: 'Cutive Mono', 'monospace';
+
+  background-color: var(--background-colour);
 }
+
 h1, h2, h3, h4, p {
   margin: 0;
 }
