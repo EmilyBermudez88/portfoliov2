@@ -1,0 +1,29 @@
+.contact {
+  align-items: center;
+
+  &__text {
+    margin: 0 auto;
+
+    > * {
+      margin-bottom: var(--spacing-4x);
+    }
+  }
+
+  &__icons {
+    text-align: center;
+  }
+
+  &__icon {
+    color: var(--purple);
+    font-size: 48px;
+
+    &:hover {
+      color: var(--purple-dark);
+    }
+    &:focus,
+    &:focus-visible {
+      outline-color: var(--purple-dark);
+    }
+  }
+
+}
