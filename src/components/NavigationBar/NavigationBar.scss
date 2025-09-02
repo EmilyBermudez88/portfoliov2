@@ -5,6 +5,10 @@
 .nav-link {
   padding: 0 var(--spacing-3x);
   color: var(--font-dark-colour);
+  text-decoration: none;
+  font-family: var(--font-family-questrial);
+  font-weight: 400;
+  font-size: 18px;
 
   &:not(:last-child) {
     border-right: var(--border);

@@ -1,0 +1,10 @@
+.link {
+  display: inline-block;
+
+  &--as-button {
+    font-family: var(--font-family-sans-serif);
+    padding: var(--spacing-2x) var(--spacing-6x);
+    text-decoration: none;
+    border-radius: 4px;
+  }
+}

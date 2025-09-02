@@ -31,7 +31,8 @@
   }
 
   &__title {
-    margin-bottom: var(--spacing-6x);
+    max-width: 1440px;
+    margin: 0 auto var(--spacing-6x);
   }
 }
 

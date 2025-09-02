@@ -84,18 +84,18 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
             onAnimationEnd={handleAnimationEnd}>
       <header className="drawer__header">
         <Button ref={firstFocusableEl} className="drawer__button" onClick={closeDrawer} icon={faXmark}/>
-        <Text as='h2' className="drawer__title" size={24} weight={500}>{title}</Text>
-        <Text as='h3' className="drawer__subtitle" weight={400}>{subtitle}</Text>
+        <Text as='h2' className="drawer__title" size={24} weight={500} color="white">{title}</Text>
+        <Text as='h3' className="drawer__subtitle" weight={400} color="white">{subtitle}</Text>
       </header>
       <div className="drawer__content">
         <img className="drawer__image" src={image} alt={`technology displaying home screen of ${title}`}/>
-        <Text as='h3' className="drawer__title--h3" size={18} weight={500}>About</Text>
-        <Text>{description}</Text>
-        <Text as='h3' className="drawer__title--h3" size={18} weight={500}>Technologies</Text>
+        <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="white">About</Text>
+        <Text color="white">{description}</Text>
+        <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="white">Technologies</Text>
         <ul className="drawer__language-list">
           {languages.map((lang) => 
             <li className="drawer__language">
-              <Text as='span' size={14}>{lang}</Text>
+              <Text as='span' size={14} color="var(--font-colour-dark)">{lang}</Text>
             </li>
           )}
         </ul>

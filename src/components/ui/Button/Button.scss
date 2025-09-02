@@ -2,7 +2,8 @@
   box-sizing: border-box;
   padding: var(--spacing-2x) var(--spacing-3x);
   font-size: 16px;
-  background-color: blue;
+  background-color: var(--background-colour);
+  color: var(--font-dark-colour);
   border: none;
 
   &--icon {
@@ -10,5 +11,27 @@
     height: fit-content;
     padding: var(--spacing-2x);
     border: none;
+    color: var(--font-dark-colour)
+  }
+
+  &:hover {
+    background-color: var(--background-colour-hover);
+  }
+
+  &:focus {
+    outline: 2px solid black;
+    outline-offset: calc(0px - var(--spacing-base));
+  }
+
+  &:active {
+    outline: none;
+    background-color: var(--background-colour-active);
+  }
+}
+
+//need to override button radius specificity
+button {
+  &.button {
+    border-radius: 4px;
   }
 }

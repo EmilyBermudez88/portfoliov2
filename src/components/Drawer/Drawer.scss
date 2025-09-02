@@ -11,6 +11,8 @@
   position: fixed;
   display: grid;
   grid-template-rows: max-content 1fr;
+  background-color: rgb(134, 88, 167);
+  box-shadow: -8px 0 12px 0 rgba(0,0,0, 0.4);
   
   &__header {
     display: grid;
@@ -44,23 +46,21 @@
   &__image {
     object-fit: contain;
     width: 100%;
+    border: 4px solid var(--border-colour);
   }
 
   &__language-list {
     list-style: none;
     padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-2x);
   }
 
   &__language {
-    display: inline-block;
-    padding: var(--spacing-base) var(--spacing-2x);
-    margin: 0 var(--spacing-2x);
+    padding: var(--spacing-base) var(--spacing-3x);
     border-radius: var(--border-radius);
     background-color:rgb(237, 204, 40);
-
-    &:first-child {
-      margin-left: 0;
-    }
   }
 
   &__footer {
