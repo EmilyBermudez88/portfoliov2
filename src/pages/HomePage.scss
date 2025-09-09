@@ -1,8 +1,50 @@
 .home {
-    display: flex;
     align-items: center;
-    justify-content: space-between;
-    height: 100%;
-    gap: var(--spacing-8x);
+    max-width: 1000px;
     
+    &__image {
+      position: relative;
+      width: 100%;
+      height: 230px;
+      overflow: hidden;
+
+      &--laptop {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+      }
+
+      &--code {
+        position: absolute;
+        left: 45px;
+        width: 247px;
+        overflow: hidden;
+        animation: screen 15s steps(22, end) infinite;
+      }
+    }
+}
+
+@keyframes screen {
+  0% {
+      top: 0;
+  }
+  100%{
+      top:-235px;
+  }
+}
+
+@media (max-width: 750px) {
+  .home {
+    align-content: center;
+
+    &__image {
+      &--laptop,
+      &--code {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      
+    }
+  }
 }

@@ -17,4 +17,10 @@
   &.active {
     color: white;
   }
+
+  &:hover {
+    &:not(.active) {
+      color: black;
+    }
+  }
 }

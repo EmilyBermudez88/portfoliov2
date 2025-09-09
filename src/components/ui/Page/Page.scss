@@ -14,6 +14,12 @@
 
   &__main {
     padding: var(--spacing-6x);
+
+    &:has( > .page__title) {
+      .page__content {
+        height: calc(100% - 66px);
+      }
+    }
   }
 
   &__content {
@@ -27,6 +33,19 @@
     &:has(> :only-child) {
       grid-template-columns: 1fr;
     }
+
+    &:has(> :nth-child(3)) {
+      grid-template-rows: 1fr max-content;
+      grid-template-columns: 1fr 1fr;
+      > :nth-child(3) {
+        grid-column: 1 / span 2;
+        grid-row: 2;
+      }
+    }
+
+      
+  
+
     
   }
 
@@ -47,7 +66,8 @@
 @media (max-width: 750px) {
   .page {
     &__content {
-      display: block;
+      grid-template-columns: initial;
+      row-gap: var(--spacing-4x);
     }
   }
 }
