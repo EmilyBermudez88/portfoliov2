@@ -14,22 +14,23 @@
   --border: 1px solid var(--border-colour);
   --border-radius: 8px;
 
-  --border-colour: rgb(246, 246, 246);
-  --background-colour: rgb(246, 245, 245);
-  --background-colour-hover: rgb(220, 220, 220);
+  --border-colour: rgb(242, 242, 242);
+  --element-border-dark: rgb(90,90,90);
+  --background-colour: rgb(242, 242, 242);
+  --background-colour-hover: rgb(249, 227, 115);
   --background-colour-active: rgb(200, 200, 200);
   --page-header-colour: rgb(80, 80, 80);
   --font-colour: rgb(90, 90, 90);
   --font-dark-colour: rgb(40, 40, 40);
   --font-light-colour: rgb(240, 240, 240);
 
+  --white: rgb(250, 250, 250);
   --purple: rgb(171, 114, 212);
-  --purple-dark: rgb(154, 101, 191);
+  --purple-dark: rgb(144, 93, 180);
 
   --font-family-questrial: 'Questrial', sans-serif;
-  --font-family-sans-serif: 'Lexend', 'sans-serif';
-  --font-family-serif: 'Times New Roman', 'serif';
-  --font-family-monospace: 'Cutive Mono', 'monospace';
+  --font-family-sans-serif: 'Lexend', sans-serif;
+  --font-family-serif: 'Times New Roman', serif;
 }
 
 body {
