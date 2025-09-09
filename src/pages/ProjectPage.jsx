@@ -38,7 +38,7 @@ const ProjectPage = () => {
     <>
       <Page>
         <Page.Header />
-        <Page.Content title={'projects'}>
+        <Page.Content title="projects">
           <div className="project-page__list">
             {projectDataSet.map((project, idx) => (
               <ProjectItem

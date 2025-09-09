@@ -1,8 +1,10 @@
 .project {
   display: flex;
   position: relative;
-  background-color: rgb(212, 212, 212);
+  border: 2px solid var(--element-border-dark);
+  background-color: rgb(255, 255, 255);
   border-radius: var(--border-radius);
+  box-shadow: 3px 3px 5px var(--background-colour-active);
 
   &.narrow {
     width: 40%;
@@ -48,7 +50,7 @@
   &:hover,
   &:focus-within {
     outline: none;
-    background: linear-gradient(rgba(78, 78, 78, 0.2), rgba(70, 70, 70, 0.9));
+    background: linear-gradient(rgba(78, 78, 78, 0.2), rgba(52, 52, 52, 0.9));
     .project__title,
     .project__button {
       opacity: 1;
@@ -56,7 +58,7 @@
     }
   }
   &:focus {
-    border: 1px solid white;
+    border: 1px solid var(--white);
   }
 }
 

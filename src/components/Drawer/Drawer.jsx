@@ -84,14 +84,14 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
             onAnimationEnd={handleAnimationEnd}>
       <header className="drawer__header">
         <Button ref={firstFocusableEl} className="drawer__button" onClick={closeDrawer} icon={faXmark}/>
-        <Text as='h2' className="drawer__title" size={24} weight={500} color="white">{title}</Text>
-        <Text as='h3' className="drawer__subtitle" weight={400} color="white">{subtitle}</Text>
+        <Text as='h2' className="drawer__title" size={24} weight={500} color="var(--white)">{title}</Text>
+        <Text as='h3' className="drawer__subtitle" weight={400} color="var(--white)">{subtitle}</Text>
       </header>
       <div className="drawer__content">
         <img className="drawer__image" src={image} alt={`technology displaying home screen of ${title}`}/>
-        <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="white">About</Text>
-        <Text color="white">{description}</Text>
-        <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="white">Technologies</Text>
+        <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="var(--white)">About</Text>
+        <Text color="var(--white)">{description}</Text>
+        <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="var(--white)">Technologies</Text>
         <ul className="drawer__language-list">
           {languages.map((lang) => 
             <li className="drawer__language">
@@ -100,9 +100,7 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
           )}
         </ul>
         <footer className="drawer__footer">
-          {/* <Text as='h3' className="drawer__title--h3" size={18} weight={500}>Website</Text> */}
           <Link href={site} external={true} type="button">WEBSITE</Link>
-          {/* <Text as='h3' className="drawer__title--h3" size={18} weight={500}>GitHub</Text> */}
           <Link ref={lastFocusableEl} href={gitHub} external={true} type="button" >GITHUB</Link>
         </footer>
       </div>
