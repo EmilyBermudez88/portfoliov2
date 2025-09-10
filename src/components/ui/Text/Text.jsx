@@ -8,7 +8,7 @@ const textFamilies = {
   allura: 'var(--font-family-allura)',
 }
 
-const Text = ({as: Component = 'p', children, size = '16px', color = 'var(--font-colour)', className = null, family= 'sans-serif', weight='300', hidden}) => {
+const Text = ({as: Component='p', children, size='16px', color='var(--font-colour)', id=null, className=null, family='sans-serif', weight='400', hidden}) => {
   return (
     <Component className={classNames('text', family, className)}
                aria-hidden={hidden}

@@ -23,7 +23,7 @@
     }
     &:focus,
     &:focus-visible {
-      outline-color: var(--purple-dark);
+      outline: 2px solid var(--purple-dark);
     }
   }
 }

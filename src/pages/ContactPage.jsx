@@ -12,7 +12,7 @@ const ContactPage = () => {
       <Page.Header />
       <Page.Content className="contact">
         <div className="contact__text">
-          <Text as="h2" size={60} family="questrial" color="var(--page-header-colour)">
+          <Text as="h1" size={60} family="questrial" color="var(--page-header-colour)">
             Thanks for stopping by...
           </Text>
           <Text size={18}>
@@ -20,13 +20,13 @@ const ContactPage = () => {
             at any of the links below.
           </Text>
           <div className="contact__icons">
-            <Link className="contact__icon" href="https://www.linkedin.com/in/bermudezemily/" external={true} label="link to LinkedIn profile">
+            <Link className="contact__icon" href="https://www.linkedin.com/in/bermudezemily/" external={true} label="open LinkedIn profile in new tab">
               <FontAwesomeIcon  icon={faSquareLinkedin} />
             </Link>
-            <Link className="contact__icon" href="https://github.com/EmilyBermudez88" external={true} label="link to Github profile">
+            <Link className="contact__icon" href="https://github.com/EmilyBermudez88" external={true} label="open Github profile in new tab">
               <FontAwesomeIcon icon={faGithub} />
             </Link>
-            <Link className="contact__icon" href="mailto:read.emily88@gmail.com" externa={true} label="link to email">
+            <Link className="contact__icon" href="mailto:read.emily88@gmail.com" external={true} label="send email to Emily Bermudez">
               <FontAwesomeIcon icon={faEnvelope} />
             </Link>
           </div>

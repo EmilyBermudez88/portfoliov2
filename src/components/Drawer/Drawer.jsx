@@ -81,14 +81,16 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
             role="dialog"
             className={`drawer drawer--${openState}`}
             onKeyDown={handleKeyDown}
-            onAnimationEnd={handleAnimationEnd}>
+            onAnimationEnd={handleAnimationEnd}
+            aria-modal={true}
+            aria-labelledby="drawer-title">
       <header className="drawer__header">
-        <Button ref={firstFocusableEl} className="drawer__button" onClick={closeDrawer} icon={faXmark}/>
-        <Text as='h2' className="drawer__title" size={24} weight={500} color="var(--white)">{title}</Text>
+        <Button ref={firstFocusableEl} className="drawer__button" onClick={closeDrawer} icon={faXmark} label="close drawer" />
+        <Text as='h2' id="drawer-title" className="drawer__title" size={24} weight={500} color="var(--white)">{title}</Text>
         <Text as='h3' className="drawer__subtitle" weight={400} color="var(--white)">{subtitle}</Text>
       </header>
       <div className="drawer__content">
-        <img className="drawer__image" src={image} alt={`technology displaying home screen of ${title}`}/>
+        <img className="drawer__image" src={image} alt={`screenshot of user interaction with project ${title}`}/>
         <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="var(--white)">About</Text>
         <Text color="var(--white)">{description}</Text>
         <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="var(--white)">Technologies</Text>
