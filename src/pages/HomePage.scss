@@ -17,20 +17,41 @@
 
       &--code {
         position: absolute;
-        left: 45px;
-        width: 247px;
+        left: 150px;
+        width: 145px;
         overflow: hidden;
-        animation: screen 15s steps(22, end) infinite;
+        animation: screenRoll 15s steps(22, end) infinite;
+      }
+
+      &--terminal {
+        position: absolute;
+        top: 110px;
+        left: 200px;
+        width: 80px;
+        opacity: 0;
+        animation: terminalOpacity 0.2s forwards 2s;
       }
     }
 }
 
-@keyframes screen {
+@keyframes screenRoll {
   0% {
       top: 0;
   }
   100%{
-      top:-235px;
+      top:-210px;
+  }
+}
+
+@keyframes terminalOpacity {
+  0% {
+    width: 0px;
+    top: 140px;
+  }
+  100% {
+    opacity: 1;
+    width: 80px;
+    top: 110px;
   }
 }
 
@@ -40,11 +61,19 @@
 
     &__image {
       &--laptop,
-      &--code {
+      &--code,
+      &--terminal {
         left: 50%;
         transform: translateX(-50%);
       }
-      
+
+      &--code {
+        left: calc(50% + 50px);
+      } 
+
+      &--terminal {
+        left: calc(50% + 70px);
+      } 
     }
   }
 }

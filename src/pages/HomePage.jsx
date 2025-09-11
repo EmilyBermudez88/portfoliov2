@@ -1,7 +1,8 @@
 import Page from "../components/ui/Page/Page";
 import Text from '../components/ui/Text/Text';
 import laptop from '../assets/laptop.png';
-import headerCode from "../assets/headerCode.png"
+import code from "../assets/code.png"
+import terminal from "../assets/terminal.png";
 import './HomePage.scss';
 
 const HomePage = () => {
@@ -14,8 +15,9 @@ const HomePage = () => {
           <Text as="h2" size={48} family="questrial"  color="var(--font-light-colour)">web developer</Text>
         </div>
         <div className="home__image">
-          <img className="home__image--code" src={headerCode} alt=""/>
+          <img className="home__image--code" src={code} alt=""/>
           <img className="home__image--laptop" src={laptop} alt=""/>
+          <img className="home__image--terminal" src={terminal} alt=""/>
         </div>
       </Page.Content>
     </Page>
