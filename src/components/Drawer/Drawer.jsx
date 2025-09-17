@@ -7,7 +7,7 @@ import Link from '../ui/Link/Link';
 import './Drawer.scss';
 
 const Drawer = ({ open, closeDrawer, project, image }) => {
-  const { title, subtitle, description, languages, site, gitHub } = project;
+  const { title, subtitle, description, languages, site, gitHub, note } = project;
   const dialogEl = useRef(null);
   const firstFocusableEl = useRef(null);
   const lastFocusableEl = useRef(null);
@@ -93,6 +93,7 @@ const Drawer = ({ open, closeDrawer, project, image }) => {
         <img className="drawer__image" src={image} alt={`screenshot of user interaction with project ${title}`}/>
         <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="var(--white)">About</Text>
         <Text color="var(--white)">{description}</Text>
+        {note && <Text className="drawer__note" color="var(--font-disabled-colour)" weight={200}>{note}</Text>}
         <Text as='h3' className="drawer__title--h3" size={18} weight={500} color="var(--white)">Technologies</Text>
         <ul className="drawer__language-list">
           {languages.map((lang) => 

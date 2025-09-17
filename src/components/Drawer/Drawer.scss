@@ -39,6 +39,11 @@
     opacity: 0.6;
   }
 
+  &__note {
+    margin-top: var(--spacing-4x);
+    font-style: italic;
+  }
+
   &__button {
     grid-area: close-button;
   }
