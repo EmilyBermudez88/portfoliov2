@@ -1,0 +1,5 @@
+/misfires/*        https://misfires.netlify.app/:splat        200
+/weather-to-run/* https://weathertorun.netlify.app/:splat    200
+/haikus-highway/* https://haikus-highway.netlify.app/:splat  200
+/games-night/*    https://games-night-site.netlify.app/:splat 200
+/*                /index.html                                 200

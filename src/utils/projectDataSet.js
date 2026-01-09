@@ -4,7 +4,7 @@ export const projectDataSet = [
     subtitle: 'planning for the next match',
     languages: ['React', 'HTML5', 'SASS', 'CSS3'],
     description: 'A soccer lineup application enabling users to customize team formations, assign players to preferred positions and add substitutes as needed.',
-    site: 'https://misfires.netlify.app/',
+    site: 'https://emilyreadscode.ca/misfires',
     gitHub: 'https://github.com/EmilyBermudez88/Misfires',
     width: 'wide',
     imageHome: 'misfiresHome',
