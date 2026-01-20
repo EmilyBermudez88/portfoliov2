@@ -22,3 +22,20 @@
     }
   }
 }
+
+@media (max-width: 900px) {
+  .about {
+    .technology {
+      width: 300px;
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  .about {
+    .technology {
+      margin: var(--spacing-3x) 0;
+      width: 270px;
+    }
+  }
+}
